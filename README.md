@@ -14,4 +14,4 @@ I build practical software for small businesses — **websites, Python automatio
 `Python` · `Flask` · `HTML/CSS/JS` · `Automation` · `Web Scraping` · `Ollama / Local LLMs` · `Excel/openpyxl`
 
 ### 📫 Get in touch
-Open to freelance work — **tughralkhattak@gmail.com**
+Open to freelance work — message me right here on GitHub. 💬
