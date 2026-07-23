@@ -1,4 +1,4 @@
-# Hi, I'm Tughral 👋
+# Hi, I'm Zarki 👋
 
 I build practical software for small businesses — **websites, Python automation, and private AI assistants.**
 
@@ -7,11 +7,11 @@ I build practical software for small businesses — **websites, Python automatio
 - 🤖 **AI chatbots** — including private, document-aware assistants that run entirely on your own hardware.
 
 ### 🔭 Featured projects
-- **[local-ai-chatbot](https://github.com/tughralkhattak/local-ai-chatbot)** — a private ChatGPT-style assistant that runs 100% on your own machine (Python · Flask · Ollama).
-- **[freelance-portfolio](https://github.com/tughralkhattak/freelance-portfolio)** — working samples: a responsive business website and a Python automation tool.
+- **[local-ai-chatbot](https://github.com/zarkidev/local-ai-chatbot)** — a private ChatGPT-style assistant that runs 100% on your own machine (Python · Flask · Ollama).
+- **[freelance-portfolio](https://github.com/zarkidev/freelance-portfolio)** — working samples: a responsive business website and a Python automation tool.
 
 ### 🧰 Tech I work with
 `Python` · `Flask` · `HTML/CSS/JS` · `Automation` · `Web Scraping` · `Ollama / Local LLMs` · `Excel/openpyxl`
 
 ### 📫 Get in touch
-Open to freelance work — **tughralkhattak@gmail.com** 💬
+Open to freelance work — **zarkidev@gmail.com** 💬
